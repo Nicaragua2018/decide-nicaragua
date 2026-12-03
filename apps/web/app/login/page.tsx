@@ -3,6 +3,7 @@
 import { Suspense, useEffect, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { anotarRenovacion, destinoSeguro, reanudarSesion } from '@/lib/sesion';
+import { CORREO_CONTACTO, WHATSAPP_URL, WHATSAPP_VISIBLE } from '../portada/contacto';
 
 function LoginForm() {
   const router = useRouter();
@@ -105,6 +106,19 @@ function LoginForm() {
             {loading ? 'Iniciando sesión…' : 'Iniciar sesión'}
           </button>
         </form>
+
+        <div className="auth-invitacion">
+          <strong>¿Todavía no tienes cuenta?</strong>
+          <p>
+            A Nicaragua Decide se entra por invitación: una persona que ya es miembro y te conoce
+            te envía un enlace por correo o por WhatsApp, y con ese enlace creas tu cuenta.
+          </p>
+          <p>
+            Si no conoces a ningún miembro, escríbenos a{' '}
+            <a href={`mailto:${CORREO_CONTACTO}`}>{CORREO_CONTACTO}</a> o por WhatsApp al{' '}
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">{WHATSAPP_VISIBLE}</a>.
+          </p>
+        </div>
       </div>
     </div>
   );

@@ -24,7 +24,7 @@ export async function LoQueDecidimos() {
         {decisiones.length === 0 ? (
           <div className={s.vacio}>
             <Sacuanjoche variante="icono" tamano={20} />
-            <p>Aquí verás los primeros acuerdos de la comunidad</p>
+            <p>Aún no hay acuerdos. El primero se publicará aquí.</p>
           </div>
         ) : (
           <ul className={s.tarjetas}>

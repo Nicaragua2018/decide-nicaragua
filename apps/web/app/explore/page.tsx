@@ -23,7 +23,7 @@ export default function ExplorePage() {
           <div className="ln-nav-actions">
             <Volver href="/">Inicio</Volver>
             <a href="#contacto" className="ln-nav-link">Contacto</a>
-            <Link href="/login" className="ln-nav-cta">Registrarme</Link>
+            <Link href="/login" className="ln-nav-cta">Entrar</Link>
           </div>
         </div>
       </nav>
@@ -32,7 +32,7 @@ export default function ExplorePage() {
       <div className="ex-banner">
         <span className="ex-badge">Privado</span>
         Lo que se publica dentro de la plataforma solo lo ven los miembros, para proteger a quien participa.
-        <Link href="/login" className="ex-banner-link">Registrarme para participar →</Link>
+        <Link href="/login" className="ex-banner-link">Entrar para participar →</Link>
       </div>
 
       {/* ── Header ──────────────────────────────────────────────── */}
@@ -45,7 +45,7 @@ export default function ExplorePage() {
           <p className="ex-subtitle">
             Aquí te explicamos qué hacen los miembros: proponer, debatir, votar, sortear y
             revisar la auditoría. Ese contenido es privado y solo se ve con una cuenta,
-            porque protege a quien participa. Para entrar, necesitas registrarte.
+            porque protege a quien participa. Para entrar, necesitas la invitación de un miembro.
           </p>
           <Link href="/login" className="ln-btn-primary" style={{ marginTop: '0.5rem' }}>
             Quiero participar
@@ -206,7 +206,7 @@ export default function ExplorePage() {
             </p>
             <div style={{ marginTop: '1.5rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
               <Link href="/login" className="ln-btn-white" style={{ fontSize: '0.875rem', padding: '0.7rem 1.5rem' }}>
-                Registrarme
+                Entrar
               </Link>
               <Link href="/" className="ln-btn-ghost-white" style={{ fontSize: '0.875rem', padding: '0.7rem 1.5rem' }}>
                 Volver al inicio

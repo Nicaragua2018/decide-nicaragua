@@ -1,6 +1,8 @@
-// Texto que copia el botón «Compartir» de la portada: la invitación a registrarse,
+// Texto que copia el botón «Compartir» de la portada: la invitación a conocer el sitio y pedir entrada,
 // lista para pegar en WhatsApp o en redes junto con el video de invitación. Lo escribió Carlos Robleto (2026-11-15).
 // Los enlaces llevan «https://» para que cualquier aplicación los vuelva pulsables.
+import { CORREO_CONTACTO, WHATSAPP_VISIBLE } from './contacto';
+
 export const ENLACE_INVITACION = 'https://nicaraguadecide.org';
 
 // Video de invitación (la presentación narrada con el agradecimiento a RENACER).
@@ -48,10 +50,10 @@ Impulsado por OpenCivic Solutions · https://opencivicsolutions.org
 
 #NicaraguaDecide #Nicaragua #Diáspora #Democracia #LaColmena #TecnologíaCívica`;
 
-/** Invitación pública: manda a registrarse en el sitio. */
+/** Invitación pública: manda a ver el sitio y a pedir la invitación (no hay registro abierto). */
 export const TEXTO_INVITACION = `${CUERPO}
 
-👉 Mira el video y regístrate en ${ENLACE_INVITACION} con el botón «Únete a la comunidad». Te contactaremos para completar tu verificación.
+👉 Mira el video en ${ENLACE_INVITACION} y pide tu invitación escribiendo a ${CORREO_CONTACTO} o por WhatsApp al ${WHATSAPP_VISIBLE}. Te contactaremos para completar tu verificación.
 
 ${DESPEDIDA}`;
 
