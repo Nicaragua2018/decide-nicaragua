@@ -103,6 +103,10 @@ export default async function RepresentantesPage() {
             Todas estas personas fueron elegidas por la comunidad, o fundaron la plataforma y siguen en funciones hasta su
             elección.
           </p>
+          <p className="page-sub">
+            Las primeras elecciones se abrirán cuando haya un número mínimo de personas registradas. Mientras tanto,
+            el administrador fundador sigue en funciones.
+          </p>
         </div>
 
         {v === null ? (
@@ -142,7 +146,7 @@ export default async function RepresentantesPage() {
               <h2 id="obs-titulo" className="el-h2">Observadores</h2>
               <p className="el-nota mb-3">Vigilan que todo se haga según las reglas. No ocupan otro cargo.</p>
               {v.observadores.length === 0 ? (
-                <p className="el-nota">Todavía no hay observadores elegidos.</p>
+                <p className="el-nota">Todavía no hay observadores: se elegirán en las primeras elecciones.</p>
               ) : (
                 <ul className="el-observadores">
                   {v.observadores.map((o, i) => (
@@ -240,7 +244,7 @@ export default async function RepresentantesPage() {
           <div className="ln-footer-links">
             <Link href="/" className="ln-footer-link">Inicio</Link>
             <Link href="/explore" className="ln-footer-link">Cómo funciona</Link>
-            <Link href="/login" className="ln-footer-link">Registrarme</Link>
+            <Link href="/login" className="ln-footer-link">Entrar</Link>
           </div>
           <span className="ln-footer-copy">Código abierto · Auditable · Sin ánimo de lucro</span>
         </div>

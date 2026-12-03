@@ -12,13 +12,15 @@ import {
 describe('texto de invitación', () => {
   it('lleva el enlace completo al sitio, pulsable en cualquier aplicación', () => {
     expect(ENLACE_INVITACION).toBe('https://nicaraguadecide.org');
-    expect(TEXTO_INVITACION).toContain(`regístrate en ${ENLACE_INVITACION} con`);
+    expect(TEXTO_INVITACION).toContain(`Mira el video en ${ENLACE_INVITACION} y`);
   });
 
-  it('nombra el botón de la portada tal como está escrito allí', () => {
+  it('no promete un registro abierto: dice a quién pedir la invitación', () => {
     const hero = readFileSync(join(__dirname, '../app/portada/Hero.tsx'), 'utf8');
-    expect(hero).toContain('Únete a la comunidad');
-    expect(TEXTO_INVITACION).toContain('«Únete a la comunidad»');
+    expect(hero).not.toMatch(/Únete|Registrarme/);
+    expect(TEXTO_INVITACION).not.toMatch(/regístrate/i);
+    expect(TEXTO_INVITACION).toContain('admin@nicaraguadecide.org');
+    expect(TEXTO_INVITACION).toContain('+1 786 234 0155');
   });
 
   it('usa el nombre correcto del proyecto', () => {
@@ -61,8 +63,8 @@ ${enlace}
     expect(mensajeInvitacionPersonal(enlace, 36)).toContain('Vence en 36 horas.');
   });
 
-  it('no manda a registrarse por la portada: la persona ya tiene su enlace', () => {
-    expect(m).not.toContain('«Únete a la comunidad»');
+  it('no manda a pedir invitación: la persona ya tiene su enlace', () => {
+    expect(m).not.toContain('pide tu invitación');
     expect(m).toContain('no lo reenvíes');
   });
 

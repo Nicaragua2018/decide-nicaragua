@@ -55,7 +55,7 @@ export function Hero() {
 
         <div className={`${styles.heroAccion} fade-up d4`}>
           <Link href="/login" className={styles.boton}>
-            Únete a la comunidad <span aria-hidden="true">→</span>
+            Entrar a la comunidad <span aria-hidden="true">→</span>
           </Link>
           <Link href="/explore" className={styles.botonSecundario}>
             Cómo funciona
