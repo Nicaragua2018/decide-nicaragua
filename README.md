@@ -14,11 +14,11 @@ MVP completo — Fases 0–7 implementadas y con tests.
 |--------|--------|-------|
 | Autenticación por invitación (JWT HttpOnly + refresh rotation) | Completo | 25 |
 | Gestión de usuarios y panel de administración | Completo | 12 |
-| Grupos territoriales (17 departamentos de Nicaragua) | Completo | 12 |
+| Comunidades: 17 territorios de origen (15 departamentos y 2 regiones autónomas) y las de lugar de acogida | Completo | 12 |
 | Deliberación (propuestas, comentarios, señales de consenso) | Completo | 21 |
 | Votación Condorcet-Schulze verificable | Completo | 34 |
 | Sortition verificable (selección aleatoria auditable) | Completo | 39 |
-| Auditoría append-only pública | Completo | 12 |
+| Auditoría append-only, visible para los miembros | Completo | 12 |
 | Frontend Next.js (App Router, Server Components) | Completo | — |
 
 **155 tests pasan** en el backend. El frontend está funcional para los flujos de usuario principales.
