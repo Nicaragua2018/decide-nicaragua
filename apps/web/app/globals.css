@@ -657,7 +657,10 @@ tr:hover td { background: #F9FAFB; }
 }
 
 /* ── Sections ────────────────────────────────────────────────── */
-.ex-section { padding: 5rem 0; scroll-margin-top: 110px; }
+/* Al saltar a una sección, el título queda debajo de las dos barras fijas
+   (la principal, 62px, y la de secciones, ~54px) y no tapado por ellas. */
+.ex-section { padding: 5rem 0; scroll-margin-top: 124px; }
+#main-content, .ex-contact { scroll-margin-top: 70px; }
 .ex-section-inner {
   display: grid; grid-template-columns: 1fr 1fr;
   gap: 5rem; align-items: start;
@@ -1547,6 +1550,10 @@ tr:hover td { background: #F9FAFB; }
 @media (max-width: 600px) {
   .ln-nav-inner { height: auto; min-height: 62px; flex-wrap: wrap; row-gap: 0.5rem; padding-top: 0.5rem; padding-bottom: 0.5rem; }
   .ln-nav-actions { gap: 0.75rem; flex-wrap: wrap; }
+  /* En celular la barra principal ocupa dos líneas: la de secciones deja de quedarse
+     fija (quedaba tapada debajo) y los saltos dejan libre el alto de la barra principal. */
+  .ex-section-nav { position: static; }
+  .ex-section, #main-content, .ex-contact { scroll-margin-top: 116px; }
 }
 
 /* ── Chat por comunidad ─────────────────────────────────────── */
