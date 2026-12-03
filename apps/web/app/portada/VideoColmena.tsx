@@ -10,7 +10,7 @@ const MP4 = '/portada/colmena.mp4';
 const ALT_FIJA =
   'Panal de fotos de Nicaragua: volcanes, la Catedral de Granada, un guardabarranco, ' +
   'un sacuanjoche, el Güegüense y la bandera, con la imagen de Renacer en el centro y ' +
-  'Honey, la abeja, a un lado. Arriba dice: «Una República para todos: una colmena ' +
+  'un guardabarranco de peluche volando a un lado. Arriba dice: «Una República para todos: una colmena ' +
   'democrática y cooperativa».';
 
 export function VideoColmena() {

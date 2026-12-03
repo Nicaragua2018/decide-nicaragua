@@ -16,6 +16,6 @@ Todas las fotos vienen de Wikimedia Commons (datos tomados de la ficha de cada a
 Notas:
 
 - Música: Jason Shaw pide el crédito «music by audionautix.com» (CC BY 3.0, https://creativecommons.org/licenses/by/3.0). Es una pista instrumental suave; se recortó a 40 s.
-- Honey (`assets/honey.png`) es la mascota de OpenCivic (`honey-avatar-original.jpg`) con el fondo quitado.
+- El guardabarranco que vuela y arma el panal (`assets/guardabarranco-personaje.png`) es una ilustración creada con IA (Higgsfield, 2 de diciembre de 2026), con el fondo quitado. Reemplaza a Honey, la mascota de OpenCivic, que estuvo en el video hasta esa fecha.
 - La imagen de Renacer es ilustrativa y creada con IA; donde aparezca debe llevar el aviso «imagen ilustrativa creada con IA».
 - Licencias: CC0 https://creativecommons.org/publicdomain/zero/1.0/ · CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
