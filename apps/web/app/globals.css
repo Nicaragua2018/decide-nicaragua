@@ -1615,3 +1615,10 @@ tr:hover td { background: #F9FAFB; }
 @media (prefers-reduced-motion: reduce) {
   .chat .btn:hover:not(:disabled) { transform: none; }
 }
+
+/* Grupos: ideas de mesas para empezar */
+.ideas-mesas { display: grid; gap: 10px; margin-top: 8px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.ideas-mesas-item { display: flex; flex-direction: column; gap: 6px; align-items: flex-start;
+  border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px; }
+.ideas-mesas-nombre { font-weight: 600; }
+.ideas-mesas-item .btn { margin-top: auto; }
