@@ -1,4 +1,5 @@
-// Vuelo de Honey. Solo existe una pose (assets/honey.png): la vida del vuelo
+// Vuelo del guardabarranco (hasta dic. 2026 era Honey, la abeja de OpenCivic; el código
+// conserva ese nombre). Solo existe una pose (assets/guardabarranco-personaje.png): la vida del vuelo
 // sale de trayectorias curvas (Bézier), un balanceo vertical de ±8 px,
 // una inclinación de ±4° según la velocidad y un leve «respirar» de escala.
 import React from 'react';
@@ -11,6 +12,9 @@ type P = { x: number; y: number };
 type Tramo = { f0: number; f1: number; p0: P; c1: P; c2: P; p1: P };
 
 export const HONEY_ANCHO = 150;
+/** Imagen del guardabarranco: tamaño en píxeles, cuánto más ancha se dibuja que HONEY_ANCHO,
+ *  a qué altura de la imagen están las patas (0–1) y a qué distancia del centro del vuelo quedan. */
+const AVE = { ancho: 640, alto: 729, escala: 1.36, patas: 0.59, patasDy: 66 };
 /** Distancia vertical entre Honey y el centro de la pieza que carga. */
 export const CARGA_DY = 114;
 /** Radio de una pieza mientras Honey la lleva. */
@@ -36,7 +40,7 @@ const HONEY_IZQ = { x: PRIMERA.cx - MITAD_DX, y: PRIMERA.cy - MITAD_DY };
 export const HONEY_UNE = { x: PRIMERA.cx + MITAD_DX, y: PRIMERA.cy - MITAD_DY };
 const HONEY_DER = { x: S3.esperaDer.x + MITAD_DX, y: S3.esperaDer.y - MITAD_DY };
 const DESCANSO_3 = { x: 862, y: 600 };
-export const DESCANSO_FINAL = { x: 905, y: 880 };
+export const DESCANSO_FINAL = { x: 905, y: 838 };
 
 // ---------------------------------------------------------------- escena 4
 /** Separación horizontal entre las dos piezas que Honey lleva a la vez. */
@@ -154,18 +158,23 @@ export const Honey: React.FC = () => {
   const frame = useCurrentFrame();
   const e = estadoHoney(frame);
   if (!e.visible) return null;
-  const alto = (e.ancho * 800) / 689;
+  // El ave lleva las alas abiertas y la cola larga: se dibuja más ancha que el cuerpo
+  // que guía el vuelo (e.ancho) y se coloca para que las patas queden donde cuelgan las piezas.
+  const ancho = e.ancho * AVE.escala;
+  const alto = (ancho * AVE.alto) / AVE.ancho;
+  const arriba = e.y + AVE.patasDy * (e.ancho / HONEY_ANCHO) - alto * AVE.patas;
   // Sombra que se acerca y se aleja con el balanceo, para separarla del fondo blanco.
   const sombraY = 10 + Math.sin(frame * 0.21) * 3;
   return (
     <Img
-      src={staticFile('honey.png')}
+      src={staticFile('guardabarranco-personaje.png')}
       style={{
         position: 'absolute',
-        left: e.x - e.ancho / 2,
-        top: e.y - alto / 2,
-        width: e.ancho,
+        left: e.x - ancho / 2,
+        top: arriba,
+        width: ancho,
         height: alto,
+        transformOrigin: `50% ${AVE.patas * 100}%`,
         transform: `rotate(${e.rot}deg) scale(${e.escala})`,
         filter: `drop-shadow(0 ${sombraY}px 12px rgba(27,42,74,0.20))`,
       }}
