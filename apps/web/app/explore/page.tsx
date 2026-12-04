@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: 'Cómo funciona',
   description:
     'Cómo funciona Nicaragua Decide por dentro: propuestas, elecciones, sorteos y auditoría. El contenido es privado y solo lo ven los miembros.',
+  robots: { index: true, follow: true },
 };
 
 export default function ExplorePage() {

@@ -8,6 +8,7 @@ import { Volver } from '@/components/Volver';
 export const metadata: Metadata = {
   title: 'Quiénes nos representan',
   description: 'La mesa, los observadores y quienes coordinan cada comunidad de Nicaragua Decide.',
+  robots: { index: true, follow: true },
 };
 
 export const dynamic = 'force-dynamic';

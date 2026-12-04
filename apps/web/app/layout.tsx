@@ -38,10 +38,11 @@ export const metadata: Metadata = {
   },
   description:
     'Plataforma de participación democrática verificable para ciudadanos nicaragüenses.',
-  // La parte pública se ofrece a los buscadores; las páginas con sesión redirigen a /login sin ella.
+  // Por defecto nada se ofrece a los buscadores; solo lo cambian la portada (app/page.tsx),
+  // «Cómo funciona» (app/explore) y «Quiénes nos representan» (app/representantes).
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
   },
 };
 
