@@ -28,7 +28,14 @@ export default async function GruposPage() {
   const res = await serverFetch('/api/grupos');
   const ambitos = res.ok ? ((await res.json()) as GruposAmbitoResponse).ambitos : null;
   const opciones: AmbitoOpcion[] = ambitos
-    ? await Promise.all(ambitos.map(async (a) => ({ id: a.id, name: a.name, minimo: await minimoDe(a.id) })))
+    ? await Promise.all(
+        ambitos.map(async (a) => ({
+          id: a.id,
+          name: a.name,
+          minimo: await minimoDe(a.id),
+          grupos: a.grupos.map((g) => ({ id: g.id, name: g.name })),
+        })),
+      )
     : [];
 
   return (
