@@ -38,10 +38,10 @@ export const metadata: Metadata = {
   },
   description:
     'Plataforma de participación democrática verificable para ciudadanos nicaragüenses.',
-  // Por defecto nada se ofrece a los buscadores; solo la portada lo cambia (app/page.tsx).
+  // La parte pública se ofrece a los buscadores; las páginas con sesión redirigen a /login sin ella.
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
   },
 };
 
